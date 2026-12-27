@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 120 120" role="img">
+  <title>刻限 · 追踪圆盘与截止标记</title>
+
+  <path fill="currentColor" d="M99.8 53.7A40.3 40.3 0 1 1 66.3 20.2L64.45 31.86A28.49 28.49 0 1 0 88.14 55.55Z"/>
+    <path fill="currentColor" d="M55.7 40.5H70.5L62.8 64.8H52.6ZM51.8 69.8H63.4L61.3 80.6H49.7Z"/>
+    <path transform="translate(86 34) scale(.875) translate(-84.5 -35.5)" fill="currentColor" d="M83.2 22.6Q84.5 21.3 85.8 22.6L97.4 34.2Q98.7 35.5 97.4 36.8L85.8 48.4Q84.5 49.7 83.2 48.4L71.6 36.8Q70.3 35.5 71.6 34.2Z"/>
+</svg>
