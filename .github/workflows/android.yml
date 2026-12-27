@@ -39,6 +39,10 @@ jobs:
         run: |
           flutter build apk --debug --no-pub
           cp build/app/outputs/flutter-apk/app-debug.apk DueArc-preview.apk
+          aapt="$(find "$ANDROID_HOME/build-tools" -name aapt -type f | sort -V | tail -1)"
+          "$aapt" dump badging DueArc-preview.apk > "$RUNNER_TEMP/preview-badging.txt"
+          grep -F "package: name='com.xhesica.duearc.preview'" "$RUNNER_TEMP/preview-badging.txt"
+          grep -F "application-label:'刻限 · 预览'" "$RUNNER_TEMP/preview-badging.txt"
       - name: Upload preview APK
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
